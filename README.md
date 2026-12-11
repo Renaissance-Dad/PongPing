@@ -25,6 +25,8 @@ your opponent, and a little white ball.
 -   No Rigidbodies nonsense.
 -   Built with Unity 6 and C#
 
+![PongPing Screenshot](Docs/pongping_screenshot.png)
+
 ## Getting Started
 
 ### Play the game
