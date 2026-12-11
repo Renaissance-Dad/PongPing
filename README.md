@@ -4,7 +4,7 @@
 
 **Two paddles. One ball. A suspicious amount of pink.**
 
-![PongPing Banner](Docs/pongping-banner.png)
+![PongPing Banner](Docs/pongping_banner.png)
 
 PongPing is a small Pong-inspired arcade game built with **Unity 6 and
 C#** as part of my programming studies at Thomas More.
